@@ -16,19 +16,10 @@ Solutions are grouped by core DSA topics:
 
 ---
 
-## 📑 Problem Index (Topic-wise)
+## 📝 File Naming Convention
 
-### 🔹 Prefix Sum
-| # | Problem | Difficulty | Solution |
-|---|---------|------------|----------|
-| 523 | [Continuous Subarray Sum](https://leetcode.com/problems/continuous-subarray-sum/) | Medium | [Java](./Prefix-sum/ContinuousSubarraySum.java) |
-| 304 | [Range Sum Query 2D - Immutable](https://leetcode.com/problems/range-sum-query-2d-immutable/) | Medium | [Java](./Prefix-sum) |
-| 1991 | [Find the Middle Index in Array](https://leetcode.com/problems/find-the-middle-index-in-array/) | Easy | [Java](./Prefix-sum) |
-
-### 🔹 HashMap
-| # | Problem | Difficulty | Solution |
-|---|---------|------------|----------|
-| 442 | [Find All Duplicates in an Array](https://leetcode.com/problems/find-all-duplicates-in-an-array/) | Medium | [Java](./Hashmap) |
+- **Folders:** Lowercase/kebab-case topic names (e.g., `Prefix-sum`, `Hashmap`).
+- **Files:** `PascalCase` Java class names matching the problem (e.g., `ContinuousSubarraySum.java`).
 
 ---
 
